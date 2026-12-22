@@ -2,7 +2,7 @@
 Notesapp - Offline notes app with an interface like Whatsapp and Telegram.
 
 ## Description
-Offline notes app with an interface like Whatsapp and Telegram for windows, linux, macos and Android.
+Offline notes app with an interface like Whatsapp and Telegram for Windows, Linux, Macos and Android.
 
 ### Features
 - Add text notes
