@@ -22,8 +22,8 @@ Offline notes app with an interface like Whatsapp and Telegram for Windows, Linu
 ## Editions
 
 - Free - allows 25 notes, find the app downloads in the releases section, good for testing.
-- Standard - allows up to 200 notes $10. <a href="">Purchase here</a>.
-- Pro - allows up to 1000 notes $50. <a href="">Purchase here</a>.
+- Standard - allows up to 200 notes $10. <a href="https://mtseet.gumroad.com/l/notesapp-standard?wanted=true">Purchase here</a>.
+- Pro - allows up to 1000 notes $50. <a href="https://mtseet.gumroad.com/l/notesapp-pro?wanted=true">Purchase here</a>.
 
 **Please make sure you test the app on your platform with the free edition before purchasing the app!**
 
